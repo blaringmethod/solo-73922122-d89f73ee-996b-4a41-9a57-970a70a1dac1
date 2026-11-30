@@ -1,0 +1,10 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: manual-section-mover:latest
+    container_name: manual-section-mover
+    ports:
+      - "8080:80"
+    restart: unless-stopped

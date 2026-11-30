@@ -1,0 +1,19 @@
+{
+  "name": "manual-section-mover",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "维修手册 Markdown 拆章工具：移动二级标题整节并改写章节链接",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.2"
+  }
+}
